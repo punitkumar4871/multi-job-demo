@@ -1,0 +1,13 @@
+{
+  "name": "multi-job-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo Build completed",
+    "test": "echo Tests passed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
